@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 검사 화면 (WPF). 판정 로직은 VisionInspector.Core, 여기는 보여 주기·조작만 -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>VisionInspector.App</RootNamespace>
+    <AssemblyName>VisionInspector</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisionInspector.Core\VisionInspector.Core.csproj" />
+  </ItemGroup>
+
+</Project>

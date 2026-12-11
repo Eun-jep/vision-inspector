@@ -1,0 +1,35 @@
+data/
+__pycache__/
+*.pyc
+bin/
+obj/
+.venv/
+models/weights/
+models/*/bank.pt
+models/*/model.onnx
+results/*.log
+
+history/
+
+# 포트폴리오 사진 중 올리지 않을 것 (경로가 보이거나 이전 모델 결과)
+docs/portfolio/01_*
+docs/portfolio/02_*
+docs/portfolio/03_*
+docs/portfolio/04_live_ok.png
+docs/portfolio/05_live_ng.png
+docs/portfolio/06_live_full_run_nut_cam2.png
+
+# 경로가 보이는 이전 스크린샷
+docs/images/
+
+# 시연 대본은 올리지 않음
+docs/DEMO_SCRIPT.md
+
+# 구성 사진(폰 촬영)은 포트폴리오 전용
+docs/portfolio/07_*
+
+# C#/파이썬 점수 비교용 기준값(export.py로 다시 만들어짐)
+models/*/reference/
+
+# 내부 계획서는 올리지 않음
+docs/PLAN.md

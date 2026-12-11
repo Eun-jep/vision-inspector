@@ -1,0 +1,47 @@
+{
+  "category": "nut_cam2",
+  "coreset": 0.1,
+  "bank_size": 15680,
+  "image_auroc": 0.9912,
+  "pixel_auroc": null,
+  "threshold": 2.0971,
+  "val_score_max": 2.0971,
+  "good_test_score_range": [
+    1.807,
+    2.255
+  ],
+  "defect_score_min": 1.969,
+  "confusion": {
+    "TP": 91,
+    "FN": 2,
+    "FP": 2,
+    "TN": 20
+  },
+  "per_type": {
+    "bent": {
+      "n": 25,
+      "검출": 24,
+      "미검출": 1
+    },
+    "color": {
+      "n": 22,
+      "검출": 21,
+      "미검출": 1
+    },
+    "flip": {
+      "n": 23,
+      "검출": 23,
+      "미검출": 0
+    },
+    "good": {
+      "n": 22,
+      "오검출(정상을 불량으로)": 2
+    },
+    "scratch": {
+      "n": 23,
+      "검출": 23,
+      "미검출": 0
+    }
+  },
+  "sec_per_image_distance_cpu": 0.21
+}

@@ -1,0 +1,47 @@
+{
+  "category": "metal_nut",
+  "coreset": 0.1,
+  "bank_size": 15680,
+  "image_auroc": 0.998,
+  "pixel_auroc": 0.9853,
+  "threshold": 1.9651,
+  "val_score_max": 1.9651,
+  "good_test_score_range": [
+    1.658,
+    2.18
+  ],
+  "defect_score_min": 2.078,
+  "confusion": {
+    "TP": 93,
+    "FN": 0,
+    "FP": 3,
+    "TN": 19
+  },
+  "per_type": {
+    "bent": {
+      "n": 25,
+      "검출": 25,
+      "미검출": 0
+    },
+    "color": {
+      "n": 22,
+      "검출": 22,
+      "미검출": 0
+    },
+    "flip": {
+      "n": 23,
+      "검출": 23,
+      "미검출": 0
+    },
+    "good": {
+      "n": 22,
+      "오검출(정상을 불량으로)": 3
+    },
+    "scratch": {
+      "n": 23,
+      "검출": 23,
+      "미검출": 0
+    }
+  },
+  "sec_per_image_distance_cpu": 0.225
+}

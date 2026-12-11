@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VisionInspector.App/VisionInspector.App.csproj" />
+    <Project Path="src/VisionInspector.Core/VisionInspector.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VisionInspector.Core.Tests/VisionInspector.Core.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/VisionInspector.Verify/VisionInspector.Verify.csproj" />
+  </Folder>
+</Solution>

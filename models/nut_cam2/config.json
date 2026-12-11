@@ -1,0 +1,23 @@
+{
+  "category": "nut_cam2",
+  "resize": 256,
+  "crop": 224,
+  "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "resize_note": "PIL BILINEAR(축소 시 안티앨리어싱 포함) 기준. C# 전처리는 이 결과와 맞춰야 함",
+  "patch_grid": 28,
+  "gaussian_sigma": 4.0,
+  "upsample": "bilinear, align_corners=False",
+  "score": "가우시안 처리한 224x224 지도의 최댓값",
+  "threshold": 2.0971,
+  "bank_size": 15680,
+  "feature_dim": 1536
+}
